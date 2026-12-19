@@ -82,3 +82,97 @@ a:hover {
 a:active {
   color: var(--text);
 }
+
+/* ==========================================
+   Header and navigation
+   ========================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1rem;
+  background: var(--header-bg);
+  border-bottom: 2px solid var(--accent);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-right: auto;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.logo:link,
+.logo:visited {
+  color: var(--header-text);
+}
+
+.logo:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+
+.main-nav {
+  width: 100%;
+  order: 3;
+}
+
+.main-nav > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.main-nav a {
+  display: block;
+  padding: 0.4rem 0.2rem;
+  text-decoration: none;
+}
+
+.main-nav a:link,
+.main-nav a:visited {
+  color: var(--header-text);
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--accent);
+}
+
+.main-nav a:active {
+  color: var(--accent-hover);
+}
+
+@media (min-width: 600px) {
+  .main-nav {
+    width: auto;
+    order: 0;
+  }
+}
+
+/* ==========================================
+   Footer
+   ========================================== */
+.site-footer {
+  padding: 1.5rem 1rem;
+  text-align: center;
+  background: var(--header-bg);
+  color: var(--header-text);
+  border-top: 2px solid var(--accent);
+}
+
+.site-footer p {
+  margin: 0;
+}
