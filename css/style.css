@@ -176,3 +176,93 @@ a:active {
 .site-footer p {
   margin: 0;
 }
+/* ==========================================
+   Buttons
+   ========================================== */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button.btn {
+  color: var(--btn-text);
+}
+
+a.btn:link,
+a.btn:visited {
+  color: var(--btn-text);
+}
+
+a.btn:hover,
+button.btn:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  text-decoration: none;
+}
+
+a.btn:active {
+  color: var(--btn-text);
+}
+
+.btn-outline {
+  background: transparent;
+}
+
+a.btn-outline:link,
+a.btn-outline:visited {
+  color: var(--accent);
+}
+
+a.btn-outline:hover {
+  color: var(--btn-text);
+}
+
+/* ==========================================
+   Hero section (home page)
+   ========================================== */
+#hero {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+#hero img {
+  margin: 0 auto 1rem;
+}
+
+#hero h1 {
+  margin: 0.3rem 0;
+  font-size: 2.2rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.eyebrow::before {
+  content: "\2615  ";
+}
+
+.tagline {
+  color: var(--muted);
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-top: 1.2rem;
+}
+
