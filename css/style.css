@@ -1,1 +1,84 @@
 /* Kettle Coffee - style.css */
+
+/* ==========================================
+   Colour variables
+   ========================================== */
+:root {
+  --bg: #f6efe7;
+  --surface: #ffffff;
+  --text: #2b1d14;
+  --muted: #6b5545;
+  --accent: #a85a14;
+  --accent-hover: #7f420b;
+  --border: #dccdbb;
+  --header-bg: #3b2418;
+  --header-text: #f6efe7;
+  --btn-text: #ffffff;
+}
+
+/* Dark coffee theme (used by default) */
+body.dark {
+  --bg: #17100c;
+  --surface: #241913;
+  --text: #f3e7da;
+  --muted: #c4ad98;
+  --accent: #e0a060;
+  --accent-hover: #f0bd88;
+  --border: #3b2a1f;
+  --header-bg: #0f0a07;
+  --header-text: #f3e7da;
+  --btn-text: #1b0f08;
+}
+
+/* ==========================================
+   Base styles
+   ========================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+/* Links (LVHA order) */
+a:link {
+  color: var(--accent);
+}
+
+a:visited {
+  color: var(--muted);
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+a:active {
+  color: var(--text);
+}
