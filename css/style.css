@@ -310,3 +310,37 @@ a.btn-outline:hover {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+/* ==========================================
+   About page
+   ========================================== */
+.intro::first-letter {
+  color: var(--accent);
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+}
+
+.values li {
+  margin-bottom: 0.4rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+}
+
+th,
+td {
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+th {
+  background: var(--accent);
+  color: var(--btn-text);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--bg);
+}
