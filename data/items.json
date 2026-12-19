@@ -1,1 +1,67 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "Espresso",
+    "category": "hot",
+    "price": 250,
+    "image": "images/espresso.svg",
+    "description": "A small, strong shot of pure coffee."
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "category": "hot",
+    "price": 400,
+    "image": "images/cappuccino.svg",
+    "description": "Espresso with steamed milk and thick foam."
+  },
+  {
+    "id": 3,
+    "name": "Caramel Latte",
+    "category": "hot",
+    "price": 450,
+    "image": "images/latte.svg",
+    "description": "Smooth milk coffee with sweet caramel."
+  },
+  {
+    "id": 4,
+    "name": "Americano",
+    "category": "hot",
+    "price": 300,
+    "image": "images/americano.svg",
+    "description": "Espresso topped up with hot water."
+  },
+  {
+    "id": 5,
+    "name": "Iced Coffee",
+    "category": "cold",
+    "price": 380,
+    "image": "images/iced-coffee.svg",
+    "description": "Chilled coffee with milk and plenty of ice."
+  },
+  {
+    "id": 6,
+    "name": "Cold Brew",
+    "category": "cold",
+    "price": 420,
+    "image": "images/cold-brew.svg",
+    "description": "Coffee steeped slowly in cold water for 12 hours."
+  },
+  {
+    "id": 7,
+    "name": "Chocolate Brownie",
+    "category": "dessert",
+    "price": 300,
+    "image": "images/brownie.svg",
+    "description": "A soft, fudgy brownie baked fresh every day."
+  },
+  {
+    "id": 8,
+    "name": "Butter Croissant",
+    "category": "dessert",
+    "price": 280,
+    "image": "images/croissant.svg",
+    "description": "Flaky and buttery, perfect with a hot drink."
+  }
+]
+
