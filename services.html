@@ -53,6 +53,16 @@
     </section>
      <section id="menu">
       <h2>Our Menu</h2>
+      <div class="tools">
+        <label for="search">Search the menu</label>
+        <input type="search" id="search" placeholder="Try latte or brownie">
+        <div class="filters" role="group" aria-label="Filter by category">
+          <button type="button" class="filter-btn active" data-category="all">All</button>
+          <button type="button" class="filter-btn" data-category="hot">Hot</button>
+          <button type="button" class="filter-btn" data-category="cold">Cold</button>
+          <button type="button" class="filter-btn" data-category="dessert">Dessert</button>
+        </div>
+      </div>
       <p id="menu-status" aria-live="polite">Loading menu...</p>
       <div id="menu-grid" class="grid"></div>
     </section>

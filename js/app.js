@@ -65,3 +65,40 @@ async function loadItems() {
 if (menuGrid) {
   loadItems();
 }
+// ==========================================
+// Search and category buttons
+// ==========================================
+const searchBox = document.querySelector('#search');
+const filterButtons = document.querySelectorAll('.filter-btn');
+let activeCategory = 'all';
+
+// Keep only the items that match the category and the search text
+function applyFilters() {
+  const text = searchBox.value.trim().toLowerCase();
+
+  const result = allItems.filter((item) => {
+    const matchesCategory = activeCategory === 'all' || item.category === activeCategory;
+    const matchesText = item.name.toLowerCase().includes(text);
+    return matchesCategory && matchesText;
+  });
+
+  showItems(result);
+}
+
+if (searchBox) {
+  searchBox.addEventListener('input', applyFilters);
+}
+
+for (const button of filterButtons) {
+  button.addEventListener('click', () => {
+    activeCategory = button.dataset.category;
+
+    // highlight only the button that was clicked
+    for (const other of filterButtons) {
+      other.classList.remove('active');
+    }
+    button.classList.add('active');
+
+    applyFilters();
+  });
+}
