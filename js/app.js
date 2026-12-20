@@ -158,4 +158,28 @@ const mainNav = document.querySelector('#main-nav');
 menuBtn.addEventListener('click', () => {
   mainNav.classList.toggle('open'); // show or hide the menu
 });
+// ==========================================
+// Dark mode button (remembered with localStorage)
+// ==========================================
+const themeBtn = document.querySelector('#theme-btn');
+
+function applyTheme(theme) {
+  if (theme === 'dark') {
+    document.body.classList.add('dark');
+  } else {
+    document.body.classList.remove('dark');
+  }
+}
+
+// When the page opens, use the saved choice (dark is the default)
+applyTheme(localStorage.getItem('theme') || 'dark');
+
+themeBtn.addEventListener('click', () => {
+  let newTheme = 'dark';
+  if (document.body.classList.contains('dark')) {
+    newTheme = 'light';
+  }
+  localStorage.setItem('theme', newTheme);
+  applyTheme(newTheme);
+});
 
