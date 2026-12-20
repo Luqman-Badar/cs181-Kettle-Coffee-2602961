@@ -456,5 +456,29 @@ form .btn {
     grid-template-columns: 2fr 1fr;
   }
 }
+/* ==========================================
+   Form messages
+   ========================================== */
+.form-message {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+}
+
+.form-message:empty {
+  display: none;
+}
+
+.form-message.error {
+  background: #4a1d1d;
+  color: #ffd6d6;
+  border: 1px solid #c0504d;
+}
+
+.form-message.success {
+  background: #1f3a24;
+  color: #d6ffd9;
+  border: 1px solid #4caf50;
+}
 
 

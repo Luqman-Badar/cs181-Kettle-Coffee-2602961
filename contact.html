@@ -1,15 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact | Kettle Coffee</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script src="js/app.js" defer></script>
 </head>
+
 <body class="dark" id="top">
   <header class="site-header">
     <a class="logo" href="index.html">
@@ -30,7 +34,8 @@
     <div class="contact-layout">
       <section>
         <h1>Contact Us</h1>
-        <p class="intro">Have a question, a booking request or some feedback? Fill in the form and we will reply soon.</p>
+        <p class="intro">Have a question, a booking request or some feedback? Fill in the form and we will reply soon.
+        </p>
         <form id="contact-form" novalidate>
           <label for="name">Full name</label>
           <input type="text" id="name" name="name" placeholder="Your name">
@@ -48,6 +53,8 @@
 
           <label for="message">Message</label>
           <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+          <p id="form-message" class="form-message" role="alert"></p>
+
 
           <button type="submit" class="btn">Send message</button>
         </form>
@@ -65,4 +72,5 @@
     <p>&copy; 2026 Kettle Coffee. A student project for CS-181.</p>
   </footer>
 </body>
+
 </html>

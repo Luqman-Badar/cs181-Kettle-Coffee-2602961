@@ -102,3 +102,51 @@ for (const button of filterButtons) {
     applyFilters();
   });
 }
+// ==========================================
+// Contact form validation
+// ==========================================
+const contactForm = document.querySelector('#contact-form');
+
+if (contactForm) {
+  const formMessage = document.querySelector('#form-message');
+
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault(); // stop the form from being sent
+
+    const name = document.querySelector('#name').value.trim();
+    const email = document.querySelector('#email').value.trim();
+    const topic = document.querySelector('#topic').value;
+    const message = document.querySelector('#message').value.trim();
+
+    let errors = '';
+
+    if (name === '') {
+      errors += 'Please enter your name. ';
+    }
+
+    // a simple email check: there must be an @ and a dot after it
+    const atPosition = email.indexOf('@');
+    const dotPosition = email.lastIndexOf('.');
+    if (atPosition < 1 || dotPosition < atPosition + 2 || dotPosition === email.length - 1) {
+      errors += 'Please enter a valid email. ';
+    }
+
+    if (topic === '') {
+      errors += 'Please choose a topic. ';
+    }
+
+    if (message === '') {
+      errors += 'Please write a message. ';
+    }
+
+    if (errors !== '') {
+      formMessage.className = 'form-message error';
+      formMessage.textContent = errors;
+    } else {
+      formMessage.className = 'form-message success';
+      formMessage.textContent = `Thank you, ${name}! We have received your message.`;
+      contactForm.reset();
+    }
+  });
+}
+
