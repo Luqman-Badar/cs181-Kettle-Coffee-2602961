@@ -344,3 +344,23 @@ th {
 tbody tr:nth-child(even) {
   background: var(--bg);
 }
+/* ==========================================
+   Menu cards
+   ========================================== */
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.8rem;
+}
+
+.card-meta .tag {
+  color: var(--accent);
+  text-transform: capitalize;
+}
+
