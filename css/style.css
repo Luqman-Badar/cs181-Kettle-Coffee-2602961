@@ -527,5 +527,29 @@ form .btn {
     flex-direction: row;
   }
 }
+/* ==========================================
+   Back to top button
+   ========================================== */
+.top-btn {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  width: 2.8rem;
+  height: 2.8rem;
+  border: none;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--btn-text);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.top-btn[hidden] {
+  display: none;
+}
+
+.top-btn:hover {
+  background: var(--accent-hover);
+}
 
 

@@ -182,4 +182,19 @@ themeBtn.addEventListener('click', () => {
   localStorage.setItem('theme', newTheme);
   applyTheme(newTheme);
 });
+// ==========================================
+// Footer year and back to top button
+// ==========================================
+document.querySelector('#year').textContent = new Date().getFullYear();
+
+const topBtn = document.querySelector('#top-btn');
+
+// show the button only after scrolling down
+window.addEventListener('scroll', () => {
+  topBtn.hidden = window.scrollY < 300;
+});
+
+topBtn.addEventListener('click', () => {
+  window.scrollTo(0, 0);
+});
 
