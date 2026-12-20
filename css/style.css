@@ -408,5 +408,53 @@ input[type="search"] {
   background: var(--accent);
   color: var(--btn-text);
 }
+/* ==========================================
+   Contact page and form
+   ========================================== */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+form label {
+  display: block;
+  margin: 1rem 0 0.3rem;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+input[type="email"] {
+  border-left: 4px solid var(--accent);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+form .btn {
+  margin-top: 1.2rem;
+}
+
+@media (min-width: 900px) {
+  .contact-layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}
 
 
