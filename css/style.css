@@ -480,5 +480,52 @@ form .btn {
   color: #d6ffd9;
   border: 1px solid #4caf50;
 }
+/* ==========================================
+   Menu and theme buttons
+   ========================================== */
+.icon-btn {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--header-text);
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.icon-btn:hover {
+  background: var(--accent);
+  color: var(--btn-text);
+}
+
+/* ==========================================
+   Mobile menu (mobile first)
+   ========================================== */
+.main-nav {
+  display: none;
+}
+
+.main-nav.open {
+  display: block;
+}
+
+.main-nav.open > ul {
+  flex-direction: column;
+}
+
+@media (min-width: 600px) {
+  #menu-btn {
+    display: none;
+  }
+
+  .main-nav {
+    display: block;
+  }
+
+  .main-nav.open > ul {
+    flex-direction: row;
+  }
+}
 
 
